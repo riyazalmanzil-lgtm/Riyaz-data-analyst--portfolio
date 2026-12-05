@@ -1,9 +1,20 @@
-# Riyaz-data-analyst--portfolio
-my first repository on Github
-# My Data Analyst Portfolio
+# ShopSphere Sales Analysis (MySQL)
 
-Welcome to my Data Analyst Portfolio.
+SQL analysis of an e-commerce sales database.
 
-## Portfolio PDF
+## What I did
+- Designed a 5-table relational schema with primary and foreign keys
+- Loaded 1,200+ order records
+- Wrote 45 SQL queries using joins, subqueries, CTEs and window functions (RANK, LAG, NTILE)
 
-[View My Portfolio](./riyaz_porfolio.pdf)
+## Business questions answered
+- Revenue, profit and margin by category, city, sales representative and month
+- Top customers and best-selling products
+- Monthly growth
+- Inactive customers
+
+## Files
+- ShopSphere.sql: schema, data and all queries
+
+## Tools
+MySQL
